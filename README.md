@@ -31,13 +31,4 @@ I build clean, practical web applications -- from e-commerce and POS systems to 
 
 ---
 
-### GitHub Stats
-![GitHub stats](https://github-readme-stats-rickstaa.vercel.app/api?username=oguemmanuel&show_icons=true&theme=radical&hide_border=true)
-
-
-![Top languages](https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=oguemmanuel&layout=compact&theme=radical&hide_border=true)
-![Streak stats](https://github-readme-streak-stats.herokuapp.com/?user=oguemmanuel&theme=radical&hide_border=true)
-
----
-
 Thanks for stopping by!
